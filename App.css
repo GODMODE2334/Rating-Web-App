@@ -1,0 +1,29 @@
+/* src/App.css - new topnav styling and small global helper */
+
+.topnav {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  background: transparent;
+  padding: 14px 12px 6px;
+  z-index: 20;
+}
+.topnav a {
+  color: var(--accent);
+  font-weight: 600;
+  padding: 6px 10px;
+  border-radius: 8px;
+  transition: background 150ms ease, color 150ms ease;
+}
+.topnav a:hover { background: rgba(79,70,229,0.06); color: #fff; }
+.topnav a.active {
+  background: var(--accent);
+  color: white;
+  box-shadow: 0 8px 20px rgba(79,70,229,0.12);
+}
+
+/* ensure body font color inherits dark theme */
+body { color: var(--text); }
+
+/* small helper for content centering */
+.app main { display:flex; justify-content:center; }
